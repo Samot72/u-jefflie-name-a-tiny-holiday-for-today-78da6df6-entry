@@ -17,3 +17,5 @@ python3 -P -s main.py   # writes /output/entry.txt
 ```
 
 MIT licensed.
+
+Entered in the make.fun competition: https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6
